@@ -1,0 +1,5 @@
+package com.trupti.demo.repo;
+
+public interface UserRepository {
+
+}
